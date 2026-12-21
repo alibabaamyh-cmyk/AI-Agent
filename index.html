@@ -332,25 +332,26 @@ footer{padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
       </div>
     </div>
     <style>
-      .video{max-width:880px;margin:0 0 14px}
-      .vbox{position:relative;aspect-ratio:16/9;border-radius:20px;overflow:hidden;background:var(--ink)}
+      .vcard{background:var(--ink);border-radius:20px;padding:16px 20px 26px;margin:0 0 28px;max-width:880px}
+      .vhead{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;margin-bottom:18px}
+      .vhead:hover .rt span{text-decoration:underline}
+      .vhead .play{flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);display:grid;place-items:center}
+      .vhead .play svg{width:16px;height:16px;margin-left:3px}
+      .vhead .rt small{display:block;font-size:13px;color:#ffd3b8;font-weight:700}
+      .vhead .rt span{display:block;font-size:15px;font-weight:700}
+      .vbox{position:relative;aspect-ratio:16/9;max-width:640px;margin:0 auto;border-radius:8px;overflow:hidden;background:#000}
       .vbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-      .replay{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;background:var(--ink);border-radius:16px;padding:12px 18px;margin:0 0 28px;max-width:880px;transition:transform .2s}
-      .replay:hover{transform:translateY(-2px)}
-      .replay .play{flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);display:grid;place-items:center}
-      .replay .play svg{width:16px;height:16px;margin-left:3px}
-      .replay .rt small{display:block;font-size:13px;color:#ffd3b8;font-weight:700}
-      .replay .rt span{display:block;font-size:15px;font-weight:700}
+      @media(max-width:600px){.vcard{padding:14px 14px 18px}.vbox{max-width:none}}
     </style>
-    <div class="video reveal">
+    <div class="vcard reveal">
+      <a class="vhead" href="https://youtu.be/pit8-TnCMwk" target="_blank" rel="noopener">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></span>
+        <span class="rt"><small>12/10 課程回放</small><span>影片播不出來？點這裡到 YouTube 觀看 ↗</span></span>
+      </a>
       <div class="vbox">
         <iframe src="https://www.youtube-nocookie.com/embed/pit8-TnCMwk?rel=0" title="第一堂完整影片｜商品即業務" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
-    <a class="replay reveal" href="https://youtu.be/pit8-TnCMwk" target="_blank" rel="noopener">
-      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></span>
-      <span class="rt"><small>12/10 課程回放</small><span>影片播不出來？點這裡到 YouTube 觀看 ↗</span></span>
-    </a>
     <p class="intro reveal">現在生文案、做圖都不難了，難的是每家的起點不一樣。有人只有幾年前的中文型錄，有人發了幾百支品卻沒人點。這堂課不給一套通用模板，而是拆解真實商家的情境，現場示範怎麼搭配 Smart Assistant Agent（SAA）與 Accio Work，把工廠優勢轉成有轉化力的標題、詳情頁與圖片，快速補齊產品。</p>
 
     <div class="cols">
@@ -406,15 +407,15 @@ footer{padding:24px 0;color:var(--muted);font-size:13px;text-align:center}
         <p class="subtitle">不是外貿業務出身也能接單，讓 Smart Assistant Agent（SAA）與 Accio Work 當您的業務助理，從讀懂買家、回覆、報價到追單</p>
       </div>
     </div>
-    <div class="video reveal">
+    <div class="vcard reveal">
+      <a class="vhead" href="https://youtu.be/1mk5C0DIVnE" target="_blank" rel="noopener">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></span>
+        <span class="rt"><small>12/17 課程回放</small><span>影片播不出來？點這裡到 YouTube 觀看 ↗</span></span>
+      </a>
       <div class="vbox">
         <iframe src="https://www.youtube-nocookie.com/embed/1mk5C0DIVnE?rel=0" title="第二堂完整影片｜AI 業務戰力" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
       </div>
     </div>
-    <a class="replay reveal" href="https://youtu.be/1mk5C0DIVnE" target="_blank" rel="noopener">
-      <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z" fill="#fff"/></svg></span>
-      <span class="rt"><small>12/17 課程回放</small><span>影片播不出來？點這裡到 YouTube 觀看 ↗</span></span>
-    </a>
     <p class="intro reveal">有詢盤卻不知道怎麼回、報價怕報錯、報完價就石沉大海，是許多工廠型商家的日常。頂尖外貿業務員難找，這堂課用 Smart Assistant Agent（SAA）與 Accio Work 當您的 Top Sales，針對真實詢盤情境，現場示範判斷買家意圖、寫出專業英文回覆、設計追單節奏，並從 RFQ 挑出真正適合您的商機。</p>
 
     <div class="cols">
